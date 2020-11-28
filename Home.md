@@ -1,9 +1,9 @@
 Welcome to the Akka-Sharding wiki!
 
 * [1 Stateless Systems]
-    - [1.1 Stateless Systems](/stateless_system/stateless_system)
-    - [1.2 Database Sharding](/stateless_system/database_sharding)
-    - [1.3 Caching](/stateless_system/caching)
+    - [1.1 Stateless Systems](stateless_system/stateless_system)
+    - [1.2 Database Sharding](stateless_system/database_sharding)
+    - [1.3 Caching](stateless_system/caching)
 * [2 Creating an Actor](actor)
 * [3 Actor Communication](actor_communication)
 * [4 Actor State](actor_state)
