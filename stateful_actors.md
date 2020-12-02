@@ -49,5 +49,3 @@ class MyActor extends Actor{
 - If our actor fails or is terminated for any reason, the _in-memory_ state will be lost.
 - The state can be recovered during actor initialization by reading it from the database.
 - Ideally this will be the only time you have to read from the database.
-
-##
