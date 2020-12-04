@@ -30,7 +30,7 @@ val shardIdEExtractor: ExtractShardId = {
     Math.abs(entityId.hashCode % 30).toString
 }
 ```
-- In order to start the entity, the `ExtractShardId` function neds to handle `StartEntiry.
+- In order to start the entity, the `ExtractShardId` function neds to handle `StartEntiry`.
 - This allows it to determine which shard the entity will be on, based on the Id of the Entity.
 - This implies that the _Shard Id_ can be extracted from just the _Entity Id_.
 
